@@ -1,44 +1,105 @@
 ---
-title: "Redeem a Reward at the POS"
-description: "Give a customer their free drink from a full loyalty card using just their phone number."
+title: "Loyalty at the POS"
+description: "Give stamps when you charge, and add a customer's free drink to the ticket, using just their phone number."
 ---
 
-**Outcome:** a customer with a full card gets their reward at the counter, even without their wallet card open, and you see what the reward cost you in Performance.
+**Outcome:** your cashier handles the whole loyalty visit on the ticket. Stamps go on with the sale and print on the receipt, the free drink shows on the order and the kitchen ticket, and you see what rewards cost you in Performance.
 
-## Redeem a reward
+## Example: Aina's tenth stamp and her free latte
+
+Aina has 9 of 10 stamps on your "Free Latte" card.
 
 <Steps>
-  <Step title="Open Redeem reward">
-    On the POS, tap **More → Redeem reward**. Your open ticket stays as it is.
+  <Step title="Attach her phone">
+    The cashier adds a latte, taps **Add customer** and enters Aina's number. The customer row shows **Stamps 9/10** and a stamp counter set to **+1**. Above Charge, the summary reads **+1 stamp → 10/10**.
   </Step>
-  <Step title="Find the card">
-    Type the customer's phone number and tap **Find card**. A full card shows **Card full · 10 of 10 · Reward:** and your program's name, with the phone number and when the last stamp was given, so you can check it's the right customer.
+  <Step title="Charge as usual">
+    Take payment. On the Paid screen, the **Loyalty** card shows her number with **Stamps sent** and **+1 stamp → 10/10**. Her receipt prints the stamps and **REWARD READY**.
   </Step>
-  <Step title="Pick what you gave">
-    Under **What was given**, pick the drink or item from your menu. If it has options, such as oat milk or a large size, pick those too. The item you gave last time sits at the top, marked **Last redeemed**.
+  <Step title="Next visit: Add reward">
+    Enter her number again. The row now shows **Reward ready**, and a green dashed row appears on the ticket: **Add reward · Free Latte**. Tap it.
   </Step>
-  <Step title="Tap Redeem">
-    You'll see **Reward redeemed** with the item's name. Tap **Done**. The card is now redeemed, just like redeeming it from the Scan screen.
+  <Step title="Pick the drink">
+    Pick Latte, then her options, such as oat milk. Paid options are free with the reward. The ticket gets a **Free** line with a gift icon, and the customer row says **Reward added**.
+  </Step>
+  <Step title="Charge or Complete">
+    If she also buys a croissant, tap **Charge** as usual; the counter stays at +1 for the paid item. If the latte is all she takes, the ticket says **Nothing to pay** and **Complete** replaces Charge. No payment step. Paid shows **Reward redeemed**.
   </Step>
 </Steps>
 
-Other things you may see after **Find card**:
+## Stamps at Charge
 
-| Message | What it means |
-| --- | --- |
-| **6 of 10 · Not ready yet** | The card isn't full yet. Keep stamping. |
-| **No card for this number** | Check the number, or try the customer's QR code on the Scan screen. |
-| **1 more full card** | The customer has another full card. The one that expires first is redeemed now; redeem again for the next one. |
+The stamp counter sits on the customer row whenever a phone is on the ticket. It starts at **+1** for a sale and **0** for a ticket with only a free drink. Tap **−** or **+** to change it, for example +2 for two drinks. Once you tap it, your number stays even if the ticket changes. One sale gives at most one full card of stamps.
 
-<Note>Redeem reward needs an internet connection. When the POS is offline, the row shows **Needs internet**. It appears once your shop has an active loyalty program.</Note>
+Stamps that go past a full card start a new card:
 
-## The reward is not a sale
+| Customer has | You give | Summary shows |
+| --- | --- | --- |
+| 8 of 10 | +5 | **+2 → 10/10 · +3 stamps on a new card** |
+| A full card, reward not used yet | +1 | **+1 stamp on a new card · reward still ready** |
 
-Redeeming adds nothing to the ticket and changes no sales total. Your sales and items sold stay the same.
+The full card keeps its reward, ready for whenever the customer wants it.
+
+The counter works offline too. The Paid screen then says **Adds when back online**, and the stamps go on once the POS reconnects. If you set the counter to 0, nothing is stamped and **Add stamp** stays on the Paid screen for later.
+
+## Add reward on the ticket
+
+Tap **Add reward · \<your program\>** on the ticket, the **Reward ready** pill above Charge, or the customer row → **Add reward**. All three open the same list:
+
+- **On this ticket:** a drink the customer already ordered. One cup turns into the free line, with the same options. From a line of 2 lattes, one becomes free and one stays paid.
+- **Menu:** any item, with its options.
+
+To change the options, tap **Edit options** on the free line. To take the reward off, tap the trash icon on the line. The drink comes off the ticket and the reward goes back on the card (**Reward back on the card**). Removing the customer or changing the number asks first, then does the same.
+
+One reward per ticket. A customer with two full cards sees **×2** on the row; the second reward stays on their card for next time.
+
+## "In use on another device"
+
+Adding a reward reserves it for that ticket, so no other device can give it away at the same time. If another tablet has it on an open ticket, you'll see **In use at Counter 2 · since 3:12 pm**.
+
+Usually the other ticket is still being served, so leave it. If that ticket was abandoned, for example on a tablet that's switched off, tap **Release** and confirm. Release only when the other device isn't serving it: if Counter 2 still charges that ticket, the drink is free twice. Counter 2's ticket then says **Reward released elsewhere.**
+
+You can also release a reward on the petakopi.my website: open **Loyalty**, your program, then **Cards**. A reserved card shows **Held on POS ticket since …** with **Release**.
+
+## When Add reward doesn't show
+
+| What you see | Why | What to do |
+| --- | --- | --- |
+| No Add reward at all, and **Reward ready** opens **Redeem reward** | Add reward is turning on shop by shop | Ask the petakopi.my team to turn it on once all your tablets have the latest app. Use **Redeem reward** meanwhile. |
+| No Add reward row | No phone on the ticket, or the card isn't full yet | Add the customer's phone. A card at **Stamps 6/10** has no reward yet. |
+| **Add reward · Needs internet**, greyed out | The POS is offline | Reconnect, then tap it. A reward added before going offline still charges. |
+| The customer row says **Reward added** | The reward is already on this ticket | Nothing to do. |
+
+## More → Redeem reward
+
+**More → Redeem reward** still works, for example when you remember the reward only after charging. It gives the reward without adding anything to the ticket, and records it under **Loyalty rewards** in **Performance → Waste**. It can't give a reward that's on an open ticket; you'll see **In use at …** instead.
+
+<Steps>
+  <Step title="Find the card">
+    Tap **More → Redeem reward**, type the customer's phone number and tap **Find card**. A full card shows **Card full · 10 of 10 · Reward:** and your program's name.
+  </Step>
+  <Step title="Pick what you gave">
+    Under **What was given**, pick the item and its options, then tap **Redeem**. You'll see **Reward redeemed**. Tap **Done**.
+  </Step>
+</Steps>
+
+<Note>Redeem reward needs an internet connection. When the POS is offline, the row shows **Needs internet**.</Note>
+
+## Refunding or cancelling a POS sale
+
+When you tap **Record refund** on a POS order, or cancel it, petakopi.my puts the sale's reward back on the customer's card and takes back the stamps that sale gave. The confirm reminds you: "Any reward goes back on the card if it can, and stamps from this sale are taken back."
+
+The order page then lists what happened, such as **Reward put back on the card** or **Stamps taken back: 1 (card now 9/10)**. A reward can't go back if the card has expired since, and stamps can't come back off a card the customer has already redeemed. The order page says so.
+
+Example: Aina's latte-and-croissant sale used her reward and gave her 1 stamp on a new card. You refund it. Her full card is ready again, and her new card goes back to 0.
+
+## Pick which program the POS uses
+
+If your shop has more than one active loyalty program, choose the one the POS stamps and redeems. In the Manage panel, go to **Settings → POS → Loyalty** and pick a **POS loyalty program**. Until you pick one, the POS uses your newest active program. With one program, the page just shows its name.
 
 ## See what rewards cost you
 
-Every reward counts in your month's ingredient cost under its own name, **Loyalty rewards**, separate from waste. You'll find it on:
+Every free drink, from the ticket or from **Redeem reward**, counts in your month's ingredient cost under its own name, **Loyalty rewards**, separate from waste. You'll find it on:
 
 - **Overview**, in the ingredient cost line, for example "incl. RM 36.00 loyalty rewards".
 - **Monthly review**, as a **Loyalty rewards** row with each item and how many were given.
@@ -48,11 +109,13 @@ Every reward counts in your month's ingredient cost under its own name, **Loyalt
 
 Example: you give 12 free lattes in a month and one latte costs you RM 3.00 in ingredients. **Loyalty rewards** shows RM 36.00.
 
+Free lines don't count as sales. A ticket with only a free drink shows in your orders at RM 0.00 but adds nothing to your takings or order count. Sales by item shows them separately, for example "12 sold + 2 free".
+
 If the item has no ingredient cost yet, the reward shows **No cost yet** and the month's ingredient cost isn't final. Cost the item, or use **⋯ → Enter cost** on the reward in **Performance → Waste**.
 
-## Redeemed by mistake?
+## Redeemed by mistake with Redeem reward?
 
-The POS can't undo a redeem. Put it right in two steps:
+A reward given from the ticket comes back when you refund or cancel the sale. A reward given from **More → Redeem reward** has no sale, so put it right in two steps:
 
 1. Give the customer their full card back: on the POS, tap **More → Add stamp**, enter their phone number and set the stamps to the full count, such as 10.
 2. On the petakopi.my website, open **Performance → Waste** for that month. In the **Loyalty rewards** card, choose **⋯ → Delete** on the reward and confirm.
