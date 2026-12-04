@@ -47,6 +47,26 @@ For example, Cafe Latte already swaps beans for each bean option, and Dirty Latt
 
 Options with no same-named option on Cafe Latte keep what they have. A rule set to **Uses a different recipe or unit cost** isn't copied this way; set it on the row, or use **Manage → Copy costing from…**.
 
+## Set one rule for every drink
+
+When an option costs the same extra materials on every drink, set it once on the option group instead of on each drink. Only **Costs extra materials** works this way.
+
+For example, the **Add Frappe** group is on 14 drinks, and Frappe always adds 20 g of Frappe Powder:
+
+1. Open **Products & Pricing → Option Groups**, edit **Add Frappe**, and find the **Ingredient cost** card below the form. Each option shows how many drinks already have a rule.
+2. Next to **Frappe**, click **Set cost…**. From a drink's Costing page, you can also click **Apply to other products…** next to the group's name; it starts with that drink's Frappe rule.
+3. Under **What the option uses**, add Frappe Powder with **20** g, or choose a shared add-on. **Apply** stays off until every material has a quantity.
+4. Check the drinks list:
+   - **No rule**: ticked already.
+   - **Different rule**: changes only if you tick it, or click **Select all different**.
+   - **Already set**: nothing to do.
+   - **Can't apply here**: the drink isn't costed yet, or Frappe uses another kind of rule. Its link opens that drink's costing.
+5. Click **Apply to 9 drinks…**, review the summary, and confirm.
+
+New Frappe sales use the rule from now. The banner says how many drinks were saved. If a drink's costing was saved somewhere else meanwhile, its row refreshes and says so; it stays ticked while it still has no rule, so click Apply again to retry it.
+
+To update past sales too, click **Re-cost their sales…** in the banner. It re-costs all sales of those drinks since the date shown, not only Frappe sales, using today's costing and recipes. A drink with no sales in that time shows why and is skipped.
+
 ## Configure option costs
 
 Open each **Options: [group name]** tab and review its summaries. For example, Hot can show **No cost change**, while Cold shows **Adds Ice · 150 g · Shared**.
