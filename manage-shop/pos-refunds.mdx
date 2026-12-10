@@ -1,0 +1,67 @@
+---
+title: "Refund a POS sale"
+description: "Refund a whole sale from the POS station that rang it up, in one sheet, with the drawer and shift report kept right."
+---
+
+**Outcome:** your cashier refunds a sale right at the counter. petakopi.my marks the order refunded, takes back its loyalty stamps, and counts the refund in today's shift report.
+
+## Example: refunding D05-0768, RM 12.20 cash
+
+A customer got the wrong drink on order D05-0768 and paid RM 12.20 in cash.
+
+<Steps>
+  <Step title="Find the sale">
+    On the station that sold it, tap **More** → **History**. Type `768` in the search field. **D05-0768** shows up, even if it was days ago.
+  </Step>
+  <Step title="Open the receipt">
+    Tap the sale. Check the amount and items, then tap **Refund**, the last button on the receipt.
+  </Step>
+  <Step title="Pick a reason">
+    The Refund sheet shows **RM 12.20** and **Give back RM 12.20 from the drawer.** Tap **Wrong order** if you like. A reason is optional; **Other** lets you type your own.
+  </Step>
+  <Step title="Confirm">
+    Tap **Refund RM 12.20**. The button reads **Refunding…** while petakopi.my records it, then you see **Refunded D05-0768 · RM 12.20** and a **Refunded** pill.
+  </Step>
+  <Step title="Give the money back">
+    Hand RM 12.20 back from the drawer. Today's shift report shows it under **Includes refunds**, and expected cash drops by RM 12.20, so your count still matches.
+  </Step>
+</Steps>
+
+## Before you start
+
+- **Be online.** The refund is confirmed by petakopi.my before any money leaves the drawer. Offline, the button reads **Refund · Needs internet**. If you go offline with the sheet open, your reason stays and **Refund** turns back on when you're online.
+- **Use the station that sold it.** Each station's History holds its own sales, and the refund comes out of that station's drawer.
+- **Have a shift open.** If none is open, the **Open shift** sheet shows first. Open the shift and the Refund sheet comes right back for the same sale.
+- **Wait for it to sync.** A sale still syncing shows **Refund · Sync this sale first**.
+
+Anyone signed in to the POS can refund. The order keeps who refunded it, on which station, and the reason.
+
+## Cash and other payments
+
+| Paid by | What the sheet says | What you do |
+| --- | --- | --- |
+| Cash | Give back RM 12.20 from the drawer. | Hand the cash back. Expected cash in the shift report drops by the same amount. |
+| QR, TNG eWallet or card | Return RM 12.20 by TNG eWallet yourself. petakopi.my only records it. | Send the money back yourself, the same way the customer paid. petakopi.my records the refund; it doesn't move the money. |
+
+A refund always covers the whole order, at the receipt total.
+
+## What else happens
+
+- **Loyalty:** stamps from the sale come off the card, and a reward used on it goes back to the customer.
+- **Vouchers:** a voucher used on the order is released.
+- **Shift report:** the refund counts in the shift that's open now, even for a sale from an earlier shift.
+- **Printing:** **Print** is hidden on a refunded sale, so an old receipt can't be reprinted.
+- **Orders:** Manage → Orders shows the station and reason on the **Refunded** row, and the order leaves Needs action.
+
+## Messages you might see
+
+| Message | What it means |
+| --- | --- |
+| Refunded on petakopi.my at 3:50 pm. The money was recorded as returned. Don't give it again. | Someone already refunded it on the web or in the owner app. Nothing more to do. |
+| Refunded on this station at 3:50 pm. Give back RM 12.20 if you haven't yet. | This station refunded it earlier. Make sure the customer got the money. |
+| Nothing was refunded. Try again. | The request didn't go through. Tap **Refund** again. |
+| Status unknown, with **Check again** | petakopi.my couldn't be reached to check the sale. Hold the money until **Check again** shows the result. |
+
+## Refunding from the web
+
+You can still refund any order from **Manage → Orders → Record refund** on petakopi.my. Use it for a sale from a station you're not at, or when you're away from the counter.
